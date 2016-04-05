@@ -6,7 +6,9 @@ At the current status, the following issues are open with decreasing importance:
 - improving usability (e.g. improve and extend API)
 - introduce more features (instruments, reports etc.)
 
-## Developer guideline: 
+A more detailed roadmap will follow.
+
+## Developer guideline
 For me the following coding aspects are important
 - vectorized code
 - lightweight implementation
