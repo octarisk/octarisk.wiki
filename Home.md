@@ -6,7 +6,7 @@ The following general issues are open:
 - improving usability (e.g. improve and extend API)
 - introduce more features (instruments, reports etc.) to cover complete financial markets
 
-# Roadmap for version v0.4.0
+## Roadmap for version v0.4.0
 New instruments:
 - introduce Asian and Barrier options (closed form solutions only)
 - introduce constant maturity swaps (with convexity und timing adjustments)
