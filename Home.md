@@ -1,12 +1,22 @@
 Welcome to the octarisk wiki!
 This site will be extended in the future.
-## Roadmap
-At the current status, the following issues are open with decreasing importance:
+## Long term Roadmap
+The following general issues are open:
 - code review and bugfixing
 - improving usability (e.g. improve and extend API)
-- introduce more features (instruments, reports etc.)
+- introduce more features (instruments, reports etc.) to cover complete financial markets
 
-A more detailed roadmap will follow.
+# Roadmap for version v0.4.0
+New instruments:
+- introduce Asian and Barrier options (closed form solutions only)
+- introduce constant maturity swaps (with convexity und timing adjustments)
+- concepts for private investors instruments (e.g. human capital)
+
+New features:
+- introduce "position instruments" in order to reflect a portfolio hierarchy (fund of funds with target funds)
+
+Code refactoring:
+- rework aggregation: use (sub-)functions
 
 ## Developer guideline
 For me the following coding aspects are important
